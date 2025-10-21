@@ -12,7 +12,7 @@ Simples, leve e responsivo — perfeito para quem quer praticar lógica de progr
 - ⏱️ Contagem em **minutos, segundos e centésimos**
 - 🕰️ Relógio em tempo real no cabeçalho
 - 🔁 Alternância entre a tela de **exercícios** e o **cronômetro**
-- 🎨 Interface visual intuitiva e estilizada com CSS3
+- 🎨 Interface visual intuitiva e estilizada com CSS
 - 🧩 Ícones em formato **SVG** (corrida, natação, pesos, etc.)
 
 ---
@@ -30,23 +30,25 @@ Simples, leve e responsivo — perfeito para quem quer praticar lógica de progr
 
 ## 📁 Estrutura do Projeto
 
+```
 cronometro/
 │
-├── index.html # Página principal (estrutura da aplicação)
+├── index.html          # Página principal (estrutura da aplicação)
 │
-├── style.css # Arquivo de estilos (cores, layout e animações)
+├── style.css           # Arquivo de estilos (cores, layout e animações)
 │
-├── scripts.js # Lógica principal (cronômetro, eventos e relógio)
+├── scripts.js          # Lógica principal (cronômetro, eventos e relógio)
 │
-├── imagens/ # Ícones em formato SVG
-│ ├── close.svg # Botão para zerar o cronômetro
-│ ├── play.svg # Botão para iniciar
-│ ├── pause.svg # Botão para pausar
-│ ├── run.svg # Ícone de corrida
-│ ├── lift.svg # Ícone de musculação
-│ └── swim.svg # Ícone de natação
+├── assets/             # Ícones em formato SVG
+│   ├── close.svg       # Botão para zerar o cronômetro
+│   ├── play.svg        # Botão para iniciar
+│   ├── pause.svg       # Botão para pausar
+│   ├── run.svg         # Ícone de corrida
+│   ├── lift.svg        # Ícone de musculação
+│   └── swim.svg        # Ícone de natação
 │
-└── README.md # Documentação do projeto
+└── README.md           # Documentação do projeto
+```
 
 ---
 
@@ -55,29 +57,45 @@ cronometro/
 1. Clone o repositório:
    ```bash
    git clone https://github.com/RuanAbr3u/cronometro.git
-
+   ```
 2. Acesse a pasta do projeto:
-
-  ```bash
-
+   ```bash
    cd Projeto001
-
-3. Abra o arquivo index.html no navegador.
+   ```
+3. Abra o arquivo `index.html` no navegador.
 
 Pronto! O cronômetro estará funcionando 🎯
 
+
+```markdown
 ![Cronômetro em funcionamento](./screenshot000.png)
 ![Cronômetro em funcionamento](./screenshot001.png)
+```
 
-🤝 Contribuições
+---
 
-Contribuições são bem-vindas!
-Sinta-se à vontade para abrir issues, enviar pull requests ou sugerir melhorias.
+## 🧩 Aprendizados
 
-👨‍💻 Autor
+Durante o desenvolvimento deste projeto, foram praticados conceitos como:
+- Manipulação do **DOM**
+- Uso de **Event Listeners**
+- Controle de tempo com **setInterval()** e **clearInterval()**
+- Criação de **classes dinâmicas** via CSS
+- Organização de arquivos e boas práticas de código
 
-Desenvolvido por Ruan Abreu
+---
 
-📧 Contato: linkedin.com/in/ruan-abr3u-ti
+## 🤝 Contribuições
 
-💼 GitHub: github.com/RuanAbr3u
+Contribuições são bem-vindas!  
+Sinta-se à vontade para **abrir issues**, **enviar pull requests** ou sugerir melhorias.
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **[Ruan Abreu](https://github.com/RuanAbr3u)**  
+📧 Contato: [linkedin.com/in/ruan-abr3u-ti/] (https://linkedin.com/in/ruan-abr3u-ti/)
+💼 GitHub: [github.com/RuanAbr3u](https://github.com/RuanAbr3u)
+
+---
