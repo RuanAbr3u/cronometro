@@ -96,6 +96,7 @@ Sinta-se à vontade para **abrir issues**, **enviar pull requests** ou sugerir m
 
 Desenvolvido por **[Ruan Abreu](https://github.com/RuanAbr3u)**  
 📧 Contato: [linkedin.com/in/ruan-abr3u-ti/](https://linkedin.com/in/ruan-abr3u-ti/)
+
 💼 GitHub: [github.com/RuanAbr3u](https://github.com/RuanAbr3u)
 
 ---
